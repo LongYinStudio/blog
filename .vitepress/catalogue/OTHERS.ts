@@ -15,4 +15,8 @@ export default [
     text: "VitePress 文章发布时间",
     link: "/OTHERS/vitepress-created-at.md",
   },
+  {
+    text: "VHS 终端录制 GIF",
+    link: "/OTHERS/vhs.md",
+  },
 ];
