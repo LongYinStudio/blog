@@ -19,4 +19,8 @@ export default [
     text: "VHS 终端录制 GIF",
     link: "/OTHERS/vhs.md",
   },
+  {
+    text: "浏览器拦截 bitbrowser:// 等自定义协议",
+    link: "/OTHERS/browser-urlblocklist.md",
+  },
 ];
